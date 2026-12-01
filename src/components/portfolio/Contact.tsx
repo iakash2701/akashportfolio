@@ -170,7 +170,9 @@ export function Contact() {
               </a>
 
               <a
-                href={MAILTO_URL}
+                href={gmailUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex w-full items-center justify-center gap-2 rounded-xl px-5 sm:px-6 py-3 sm:py-3.5 text-xs sm:text-sm font-semibold transition-transform hover:scale-105 active:scale-95 border border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground"
               >
                 <Mail className="h-4 w-4 shrink-0" />
