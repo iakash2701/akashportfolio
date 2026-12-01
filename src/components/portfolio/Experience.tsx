@@ -99,18 +99,6 @@ const items = [
     ],
     tech: ["Power BI", "IoT Telemetry", "Predictive Maintenance", "SQL"]
   },
-  { 
-    company: "National Small Industries Corporation (NSIC)", 
-    role: "Cyber Security Intern", 
-    year: "2025 (Jan – Feb)",
-    location: "Chennai",
-    points: [
-      "Assisted in reviewing enterprise network traffic and firewall rules.",
-      "Generated audit reports for management review.",
-      "Learned industry-standard data handling and security protocols."
-    ],
-    tech: ["Power BI", "Excel", "Data Analytics"]
-  },
 ];
 
 export function Experience() {
