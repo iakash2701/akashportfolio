@@ -114,10 +114,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "/favicon.ico",
       },
       {
-        rel: "canonical",
-        href: "https://akashportfolio-7.vercel.app/",
-      },
-      {
         rel: "stylesheet",
         href: appCss,
       },
