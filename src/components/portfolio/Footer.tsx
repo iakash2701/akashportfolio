@@ -62,7 +62,7 @@ export function Footer() {
             &copy; {currentYear} Akash I. All rights reserved.
           </p>
           <p className="text-[11px] sm:text-xs text-muted-foreground">
-            Designed &amp; Developed with precision.
+            B.Tech AI &amp; ML &middot; Panimalar Engineering College, Chennai.
           </p>
         </div>
       </div>

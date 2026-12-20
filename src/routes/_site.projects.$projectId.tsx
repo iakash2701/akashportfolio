@@ -23,7 +23,7 @@ export const Route = createFileRoute("/_site/projects/$projectId")({
       };
     }
     const { project } = loaderData;
-    const canonicalUrl = `https://akashgallery.vercel.app/projects/${params.projectId}`;
+    const canonicalUrl = `https://akashportfolio-7.vercel.app/projects/${params.projectId}`;
     return {
       meta: [
         { title: `${project.title} — Akash I | Project Case Study` },

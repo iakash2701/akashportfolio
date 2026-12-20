@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_site/projects")({
         content:
           "Explore machine learning, computer vision, data analytics, and web projects built by Akash I, including RoboNEXUS AI task allocation, industrial safety intelligence, and YOLOv8 detection.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/projects" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/projects" },
       { name: "twitter:title", content: "Projects — Akash I | Machine Learning & Computer Vision Builds" },
       {
         name: "twitter:description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/_site/projects")({
           "Explore machine learning, computer vision, data analytics, and web projects built by Akash I, including RoboNEXUS AI task allocation, industrial safety intelligence, and YOLOv8 detection.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/projects" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/projects" }],
   }),
   component: () => <Projects />,
 });

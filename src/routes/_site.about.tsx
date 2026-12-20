@@ -17,7 +17,7 @@ export const Route = createFileRoute("/_site/about")({
         content:
           "About Akash I — B.Tech Artificial Intelligence & Machine Learning student at Panimalar Engineering College (GPA 8.22) with 9 internships and 4 hackathons.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/about" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/about" },
       { name: "twitter:title", content: "About — Akash I | AI & ML Student" },
       {
         name: "twitter:description",
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/_site/about")({
           "About Akash I — B.Tech Artificial Intelligence & Machine Learning student at Panimalar Engineering College (GPA 8.22) with 9 internships and 4 hackathons.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/about" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/about" }],
   }),
   component: () => (
     <>

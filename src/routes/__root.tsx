@@ -93,8 +93,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Portfolio of Akash I — B.Tech Artificial Intelligence & Machine Learning student specializing in Machine Learning, Computer Vision, and Data Analytics.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/" },
-      { property: "og:image", content: "https://akashgallery.vercel.app/hero-image.jpg" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/" },
+      { property: "og:image", content: "https://akashportfolio-7.vercel.app/og-image.png" },
       { property: "og:image:alt", content: "Akash I - AI & Machine Learning Portfolio Preview" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@iakash2701" },
@@ -105,7 +105,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Portfolio of Akash I — B.Tech Artificial Intelligence & Machine Learning student specializing in Machine Learning, Computer Vision, and Data Analytics.",
       },
-      { name: "twitter:image", content: "https://akashgallery.vercel.app/hero-image.jpg" },
+      { name: "twitter:image", content: "https://akashportfolio-7.vercel.app/og-image.png" },
       { name: "twitter:image:alt", content: "Akash I - AI & Machine Learning Portfolio Preview" },
     ],
     links: [
@@ -115,7 +115,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       {
         rel: "canonical",
-        href: "https://akashgallery.vercel.app/",
+        href: "https://akashportfolio-7.vercel.app/",
       },
       {
         rel: "stylesheet",
@@ -130,8 +130,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "Person",
           name: "Akash I",
           alternateName: "Akash",
-          url: "https://akashgallery.vercel.app/",
-          image: "https://akashgallery.vercel.app/hero-image.jpg",
+          url: "https://akashportfolio-7.vercel.app/",
+          image: "https://akashportfolio-7.vercel.app/og-image.png",
           jobTitle: "AI & ML Student & Developer",
           description:
             "B.Tech Artificial Intelligence and Machine Learning undergraduate at Panimalar Engineering College building practical machine learning, computer vision, data analytics, and web applications.",

@@ -75,14 +75,12 @@ export function Hero() {
             >
               <Download className="h-4 w-4 shrink-0" /> Download Resume
             </a>
-            <a
-              href="/Akash_I_Resume.pdf"
-              target="_blank"
-              rel="noreferrer"
+            <Link
+              to="/resume"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-border px-5 sm:px-6 py-3 text-xs sm:text-sm font-semibold transition-all hover:border-border/80"
             >
               View Resume
-            </a>
+            </Link>
             <Link
               to="/contact"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-border px-5 sm:px-6 py-3 text-xs sm:text-sm font-semibold transition-all hover:border-accent hover:text-accent"

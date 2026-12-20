@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_site/skills")({
         content:
           "Technical skill set of Akash I — Machine Learning, Deep Learning, Computer Vision, Python, TensorFlow, PyTorch, React, SQL, and Power BI.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/skills" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/skills" },
       { name: "twitter:title", content: "Technical Skills — Akash I | AI, ML, Python, SQL & Power BI" },
       {
         name: "twitter:description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/_site/skills")({
           "Technical skill set of Akash I — Machine Learning, Deep Learning, Computer Vision, Python, TensorFlow, PyTorch, React, SQL, and Power BI.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/skills" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/skills" }],
   }),
   component: () => <Skills />,
 });

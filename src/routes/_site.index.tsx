@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_site/")({
         content:
           "Portfolio of Akash I — B.Tech AI & ML student at Panimalar Engineering College developing machine learning, deep learning, computer vision, and data analytics solutions.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/" },
       { name: "twitter:title", content: "Akash I | AI & ML Student | Machine Learning, Computer Vision & Data Analytics" },
       {
         name: "twitter:description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/_site/")({
           "Portfolio of Akash I — B.Tech AI & ML student at Panimalar Engineering College developing machine learning, deep learning, computer vision, and data analytics solutions.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/" }],
   }),
   component: () => (
     <>

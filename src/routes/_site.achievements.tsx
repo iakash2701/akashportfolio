@@ -17,7 +17,7 @@ export const Route = createFileRoute("/_site/achievements")({
         content:
           "Achievements and verified certificates of Akash I — YHACK '26 National Hackathon, IEEEXtreme 19.0, FedEx Hackathon, Podar Hackathon, and academic honors.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/achievements" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/achievements" },
       { name: "twitter:title", content: "Achievements — Akash I | Hackathons, Awards & Certifications" },
       {
         name: "twitter:description",
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/_site/achievements")({
           "Achievements and verified certificates of Akash I — YHACK '26 National Hackathon, IEEEXtreme 19.0, FedEx Hackathon, Podar Hackathon, and academic honors.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/achievements" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/achievements" }],
   }),
   component: () => (
     <>

@@ -13,7 +13,7 @@ export function Projects({ featuredOnly = false }: { featuredOnly?: boolean }) {
         <SectionHeading 
           eyebrow="Projects" 
           title={featuredOnly ? "Featured Projects" : "All Projects"} 
-          subtitle="Real builds backed by my GitHub repositories."
+          subtitle="Selected machine learning, computer vision, data analytics, and web engineering projects."
           level={featuredOnly ? "h2" : "h1"}
         />
 
@@ -72,7 +72,16 @@ export function Projects({ featuredOnly = false }: { featuredOnly?: boolean }) {
                     {p.demo ? (
                       <>
                         <a href={p.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-border px-3 py-2 text-xs font-semibold transition-colors hover:border-primary hover:text-primary active:scale-95">
-                          <ExternalLink className="h-3 w-3 shrink-0" /> Demo
+                          <ExternalLink className="h-3 w-3 shrink-0" /> Live Demo
+                        </a>
+                        <a href={p.github} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-border px-3 py-2 text-xs font-semibold transition-colors hover:border-primary hover:text-primary active:scale-95">
+                          <Github className="h-3 w-3 shrink-0" /> GitHub
+                        </a>
+                      </>
+                    ) : p.preview ? (
+                      <>
+                        <a href={p.preview} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-border px-3 py-2 text-xs font-semibold transition-colors hover:border-primary hover:text-primary active:scale-95">
+                          <ExternalLink className="h-3 w-3 shrink-0" /> Preview
                         </a>
                         <a href={p.github} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-1.5 rounded-lg border border-border px-3 py-2 text-xs font-semibold transition-colors hover:border-primary hover:text-primary active:scale-95">
                           <Github className="h-3 w-3 shrink-0" /> GitHub

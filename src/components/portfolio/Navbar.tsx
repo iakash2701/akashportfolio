@@ -9,6 +9,7 @@ const links = [
   { label: "Experience", to: "/experience" as const },
   { label: "About", to: "/about" as const },
   { label: "Achievements", to: "/achievements" as const },
+  { label: "Skills", to: "/skills" as const },
   { label: "Contact", to: "/contact" as const },
 ];
 
@@ -33,14 +34,14 @@ export function Navbar() {
           <span className="gradient-text">Akash I</span>
         </Link>
 
-        <div className="hidden items-center gap-2 lg:flex">
+        <div className="hidden items-center gap-1.5 xl:gap-2 lg:flex">
           {links.map((l) => {
             const active = pathname === l.to;
             return (
               <Link
                 key={l.to}
                 to={l.to}
-                className={`relative rounded-lg px-5 py-2 text-sm font-semibold transition-all border ${
+                className={`relative rounded-lg px-3.5 xl:px-5 py-2 text-sm font-semibold transition-all border ${
                   active 
                     ? "bg-primary text-primary-foreground border-primary" 
                     : "bg-primary/10 text-primary border-primary/20 hover:bg-primary hover:text-primary-foreground"
@@ -53,7 +54,11 @@ export function Navbar() {
           
           <Link
             to="/resume"
-            className="ml-1 relative rounded-lg px-5 py-2 text-sm font-semibold transition-all bg-primary/10 text-primary hover:bg-primary hover:text-primary-foreground border border-primary/20"
+            className={`ml-1 relative rounded-lg px-3.5 xl:px-5 py-2 text-sm font-semibold transition-all border ${
+              pathname === "/resume"
+                ? "bg-primary text-primary-foreground border-primary"
+                : "bg-primary/10 text-primary border-primary/20 hover:bg-primary hover:text-primary-foreground"
+            }`}
           >
             Resume
           </Link>

@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_site/resume")({
         content:
           "Download and preview the professional resume of Akash I — AI & Machine Learning student with experience in Python, computer vision, data analytics, and full stack development.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/resume" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/resume" },
       { name: "twitter:title", content: "Resume — Akash I | AI & Machine Learning Engineer" },
       {
         name: "twitter:description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/_site/resume")({
           "Download and preview the professional resume of Akash I — AI & Machine Learning student with experience in Python, computer vision, data analytics, and full stack development.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/resume" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/resume" }],
   }),
   component: () => <Resume />,
 });

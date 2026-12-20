@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_site/expertise")({
         content:
           "End-to-end expertise in Artificial Intelligence, predictive modeling, Computer Vision, data analytics, and modern web application development.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/expertise" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/expertise" },
       { name: "twitter:title", content: "Technical Expertise — Akash I | AI & Engineering Capabilities" },
       {
         name: "twitter:description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/_site/expertise")({
           "End-to-end expertise in Artificial Intelligence, predictive modeling, Computer Vision, data analytics, and modern web application development.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/expertise" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/expertise" }],
   }),
   component: () => <Expertise />,
 });

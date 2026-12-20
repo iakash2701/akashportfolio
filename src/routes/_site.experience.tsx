@@ -16,7 +16,7 @@ export const Route = createFileRoute("/_site/experience")({
         content:
           "Internship experience of Akash I across Bold Analytics, Bluestock, UptoSkills, RVNS, ApexPlanet, InternsForge, RINEX, and TANSAM.",
       },
-      { property: "og:url", content: "https://akashgallery.vercel.app/experience" },
+      { property: "og:url", content: "https://akashportfolio-7.vercel.app/experience" },
       { name: "twitter:title", content: "Experience — Akash I | Internships in AI, ML & Data Analytics" },
       {
         name: "twitter:description",
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/_site/experience")({
           "Internship experience of Akash I across Bold Analytics, Bluestock, UptoSkills, RVNS, ApexPlanet, InternsForge, RINEX, and TANSAM.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://akashgallery.vercel.app/experience" }],
+    links: [{ rel: "canonical", href: "https://akashportfolio-7.vercel.app/experience" }],
   }),
   component: () => <Experience />,
 });

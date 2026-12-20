@@ -20,6 +20,7 @@ export interface ProjectData {
   keyLearning: string;
   github: string;
   demo: string | null;
+  preview?: string | null;
   Icon: any;
   accent: string;
 }
@@ -53,6 +54,11 @@ export function ProjectCaseStudy({ project, previousId, nextId }: { project: Pro
             {project.demo && (
               <a href={project.demo} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-semibold text-primary-foreground transition-transform hover:scale-105 active:scale-95 shadow-lg" style={{ background: "var(--gradient-aurora)", boxShadow: `0 0 20px ${accentColor.replace(')', ' / 0.3)')}` }}>
                 <ExternalLink className="h-4 w-4 shrink-0" /> Live Demo
+              </a>
+            )}
+            {!project.demo && project.preview && (
+              <a href={project.preview} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-semibold text-primary-foreground transition-transform hover:scale-105 active:scale-95 shadow-lg" style={{ background: "var(--gradient-aurora)", boxShadow: `0 0 20px ${accentColor.replace(')', ' / 0.3)')}` }}>
+                <ExternalLink className="h-4 w-4 shrink-0" /> Preview
               </a>
             )}
             <a href={project.github} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 rounded-xl glass border border-border px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-semibold transition-colors hover:border-primary hover:text-primary active:scale-95">
