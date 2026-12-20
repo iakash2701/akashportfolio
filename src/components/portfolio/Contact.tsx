@@ -5,8 +5,7 @@ import { SectionHeading } from "./SectionHeading";
 import { toast } from "sonner";
 
 const EMAIL = "akashmuthu27012007@gmail.com";
-const WHATSAPP_URL = "https://wa.me/919751413133";
-const MAILTO_URL = `mailto:${EMAIL}`;
+const WHATSAPP_URL = `https://api.whatsapp.com/send?phone=919751413133&text=${encodeURIComponent("Hi Akash, I'd like to connect regarding an opportunity.")}`;
 
 type SubmitStatus = {
   type: "success" | "error";

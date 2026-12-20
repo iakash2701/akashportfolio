@@ -38,7 +38,7 @@ export function Footer() {
                 { Icon: Github, href: "https://github.com/iakash2701", label: "GitHub" },
                 { Icon: Linkedin, href: "https://www.linkedin.com/in/iakash2701/", label: "LinkedIn" },
                 { Icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=akashmuthu27012007@gmail.com", label: "Email" },
-                { Icon: MessageCircle, href: "https://wa.me/919751413133", label: "WhatsApp" },
+                { Icon: MessageCircle, href: `https://api.whatsapp.com/send?phone=919751413133&text=${encodeURIComponent("Hi Akash, I visited your portfolio.")}`, label: "WhatsApp" },
               ].map(({ Icon, href, label }, i) => (
                 <a
                   key={i}
