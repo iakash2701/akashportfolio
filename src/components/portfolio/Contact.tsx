@@ -103,7 +103,7 @@ export function Contact() {
   const cards = [
     { Icon: Mail, label: "Email", value: EMAIL, href: gmailUrl },
     { Icon: Phone, label: "Phone", value: "+91 97514 13133", href: "tel:+919751413133" },
-    { Icon: MapPin, label: "Location", value: "Chennai, Tamil Nadu, India", href: null },
+    { Icon: MapPin, label: "Location", value: "Arumbakkam, Chennai, Tamil Nadu, India", href: null },
     { Icon: MessageCircle, label: "WhatsApp", value: "+91 97514 13133", href: WHATSAPP_URL },
   ];
 
